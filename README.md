@@ -1,3 +1,5 @@
+<p align="center"><img src="./assets/banner.png" alt="chroma-gate banner" width="100%" /></p>
+
 # chroma-gate
 
 [![CI](https://github.com/tj-nova-ltd/chroma-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/chroma-gate/actions/workflows/ci.yml)
