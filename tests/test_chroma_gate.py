@@ -9,6 +9,8 @@ import sys
 import tempfile
 import unittest
 
+sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "src"))
+
 from chroma_gate.auditor import audit_path
 from chroma_gate.cli import main
 from chroma_gate.color_math import apca_contrast, apca_tier, delta_e_ok, linear_rgb_to_oklab, linear_rgb_to_srgb, oklab_to_linear_rgb, oklab_to_oklch, oklch_to_oklab, oklch_to_rgb, parse_color, rgb_to_oklch, srgb_to_linear_rgb, suggest_fixed_fg, wcag_contrast
