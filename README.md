@@ -4,6 +4,8 @@
 
 [![CI](https://github.com/tj-nova-ltd/chroma-gate/actions/workflows/ci.yml/badge.svg)](https://github.com/tj-nova-ltd/chroma-gate/actions/workflows/ci.yml)
 [![PyPI version](https://img.shields.io/pypi/v/chroma-gate.svg)](https://pypi.org/project/chroma-gate/) [![License: MIT](https://img.shields.io/badge/license-MIT-black.svg)](LICENSE) [![Python 3.10+](https://img.shields.io/badge/python-3.10%2B-3776AB.svg)](https://www.python.org/)
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-tj-nova-ltd-chroma-gate-58bb3580/badge.svg)](https://www.tensorblock.co/mcp/servers/github-tj-nova-ltd-chroma-gate-58bb3580)
+
 
 **Stop shipping purple-gradient AI slop. Enforce OKLCH + APCA contrast math in CI & MCP.**
 
